@@ -26,14 +26,5 @@ Place `catalog.json`, `train_gold.json`, and `test_queries.json` in the project 
 bash run.sh 2022100104_final.csv
 ```
 
-All random seeds are fixed (`seed=42`).
 
-### Pretrained Checkpoints (Optional Fast Inference)
-If you wish to skip training and directly reproduce the final predictions using our trained checkpoints:
-- Download `biencoder_st2_best` and `cross_encoder_hn_best` from: `[Google Drive Link Here]`
-- Place them under `checkpoints/` and run:
 
-```bash
-python stage4_find_w.py
-python stage5_final.py --out studentID_final.csv
-```
