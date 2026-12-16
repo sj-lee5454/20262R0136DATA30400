@@ -23,7 +23,7 @@ pip install -r requirements.txt
 Place `catalog.json`, `train_gold.json`, and `test_queries.json` in the project root directory, then run:
 
 ```bash
-bash run.sh studentID_final.csv
+bash run.sh 2022100104_final.csv
 ```
 
 All random seeds are fixed (`seed=42`).
