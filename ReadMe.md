@@ -1,6 +1,6 @@
-# DATA304 Final Project: Which Product Are These Reviews About?
+# DATA304 Final Project
 
-Multi-stage product retrieval and reranking pipeline matching 5 user reviews to top-10 candidate products out of a 50,000-product catalog (**Kaggle `Recall@10` = `0.66834`**).
+
 
 ## Pipeline Overview
 
@@ -44,7 +44,6 @@ Multi-stage product retrieval and reranking pipeline matching 5 user reviews to 
 pip install -r requirements.txt
 ```
 
-> Note: `stage3_3_self_train.py` uses `torch.amp.autocast("cuda", ...)` and `torch.amp.GradScaler("cuda", ...)`, which require **PyTorch >= 2.4.0** if running on GPU.
 
 ### 2. Run the Pipeline
 
@@ -54,6 +53,3 @@ bash run.sh 2022100104_final.csv
 
 To run the final inference stage directly:
 
-```bash
-python stage5_final.py
-```
