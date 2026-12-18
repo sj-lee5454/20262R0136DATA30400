@@ -28,3 +28,4 @@ bash run.sh 2022100104_final.csv
 
 
 
+
